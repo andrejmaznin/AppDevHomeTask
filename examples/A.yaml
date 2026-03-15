@@ -1,0 +1,31 @@
+dancers:
+  - name: Ivan
+    style: Salsa
+  - name: Andrey
+    style: Zumba
+  - name: Maria
+    style: Bachata
+  - name: Elena
+    style: Hip Hop
+  - name: Dmitry
+    style: Breakdance
+  - name: Olga
+    style: Contemporary
+  - name: Sergey
+    style: Tango
+  - name: Anna
+    style: Ballet
+  - name: Maxim
+    style: Jazz
+  - name: Natalia
+    style: Flamenco
+  - name: Igor
+    style: Popping
+  - name: Svetlana
+    style: Waltz
+  - name: Alexey
+    style: Krump
+  - name: Marina
+    style: Reggaeton
+  - name: Victor
+    style: Locking
